@@ -14,3 +14,5 @@ function diff(a, b) {
 function diff2(a, b, c) {
     return a - b - c;
 }
+
+diff(12, 5);
