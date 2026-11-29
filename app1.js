@@ -7,3 +7,7 @@ function printNum(a) {
         console.log(i);
     }
 }
+
+function diff2(a, b, c) {
+    return a - b - c;
+}
