@@ -16,3 +16,5 @@ function diff2(a, b, c) {
 }
 
 diff(12, 5);
+
+multiply(2, 3);
