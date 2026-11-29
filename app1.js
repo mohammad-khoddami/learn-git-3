@@ -20,3 +20,5 @@ diff(12, 5);
 multiply(2, 3);
 
 diff2(12, 3, 2);
+
+multiply(3, 4);
